@@ -1,0 +1,77 @@
+id,type,from_city,to_city,price,duration_hours,provider,departure_time
+1,Flight,Delhi,Mumbai,4500,2,Air India,08:00
+2,Flight,Delhi,Mumbai,3800,2,IndiGo,14:30
+3,Flight,Delhi,Bangalore,5000,2.5,SpiceJet,10:15
+4,Flight,Mumbai,Goa,3500,1.5,GoAir,09:00
+5,Flight,Bangalore,Delhi,4800,2.5,Vistara,16:00
+6,Train,Delhi,Mumbai,1200,16,Rajdhani Express,17:00
+7,Train,Delhi,Mumbai,800,18,Mumbai Mail,20:30
+8,Train,Delhi,Bangalore,1500,36,Rajdhani Express,15:00
+9,Train,Mumbai,Goa,600,12,Konkan Railway,22:00
+10,Train,Bangalore,Delhi,1400,36,Rajdhani Express,14:00
+11,Bus,Delhi,Mumbai,800,20,Volvo AC,18:00
+12,Bus,Delhi,Mumbai,500,22,Regular,19:00
+13,Bus,Delhi,Bangalore,1000,24,Volvo AC,17:00
+14,Bus,Mumbai,Goa,600,12,Volvo AC,20:00
+15,Bus,Bangalore,Delhi,950,24,Volvo AC,16:00
+16,Train,Delhi,Jaipur,400,5,Jaipur Express,08:00
+17,Bus,Delhi,Jaipur,300,6,Volvo AC,09:00
+18,Train,Mumbai,Goa,550,11,Konkan Railway,21:00
+19,Bus,Mumbai,Goa,500,13,Volvo AC,19:00
+20,Train,Bangalore,Kerala,800,12,Express,10:00
+21,Flight,Delhi,Jaipur,3500,1,IndiGo,07:00
+22,Flight,Delhi,Jaipur,3200,1,SpiceJet,18:00
+23,Flight,Mumbai,Bangalore,4200,1.5,Air India,11:00
+24,Flight,Mumbai,Bangalore,3800,1.5,IndiGo,19:30
+25,Flight,Bangalore,Mumbai,4000,1.5,Vistara,08:00
+26,Flight,Bangalore,Mumbai,3600,1.5,GoAir,15:00
+27,Flight,Delhi,Goa,5500,2.5,Air India,09:30
+28,Flight,Delhi,Goa,4800,2.5,IndiGo,13:00
+29,Flight,Mumbai,Jaipur,4500,2,SpiceJet,10:00
+30,Flight,Jaipur,Mumbai,4400,2,Vistara,16:00
+31,Flight,Bangalore,Goa,3200,1,IndiGo,12:00
+32,Flight,Goa,Bangalore,3300,1,SpiceJet,14:00
+33,Flight,Delhi,Udaipur,4000,1.5,IndiGo,08:30
+34,Flight,Mumbai,Udaipur,4500,1.5,Air India,11:30
+35,Flight,Bangalore,Kerala,3800,1.5,IndiGo,09:00
+36,Flight,Kerala,Bangalore,3700,1.5,SpiceJet,17:00
+37,Train,Delhi,Goa,1800,24,Rajdhani Express,16:00
+38,Train,Mumbai,Bangalore,1200,20,Karnataka Express,18:00
+39,Train,Bangalore,Mumbai,1150,20,Karnataka Express,20:00
+40,Train,Delhi,Udaipur,600,12,Udaipur Express,19:00
+41,Train,Mumbai,Jaipur,1500,18,Rajdhani Express,17:30
+42,Train,Jaipur,Mumbai,1450,18,Rajdhani Express,15:00
+43,Train,Bangalore,Jaipur,1800,30,Rajdhani Express,12:00
+44,Train,Jaipur,Bangalore,1750,30,Rajdhani Express,14:00
+45,Train,Goa,Bangalore,900,14,Konkan Railway,08:00
+46,Train,Mumbai,Kerala,1100,16,Konkan Railway,21:00
+47,Train,Kerala,Mumbai,1050,16,Konkan Railway,22:00
+48,Train,Delhi,Kerala,2000,40,Rajdhani Express,10:00
+49,Train,Jaipur,Delhi,450,5,Jaipur Express,06:00
+50,Train,Jaipur,Delhi,400,5,Shatabdi Express,14:00
+51,Bus,Delhi,Goa,1200,28,Volvo AC,20:00
+52,Bus,Mumbai,Bangalore,900,14,Volvo AC,21:00
+53,Bus,Bangalore,Mumbai,850,14,Volvo AC,19:00
+54,Bus,Delhi,Udaipur,800,12,Volvo AC,22:00
+55,Bus,Mumbai,Jaipur,1100,16,Volvo AC,18:00
+56,Bus,Jaipur,Mumbai,1050,16,Volvo AC,20:00
+57,Bus,Bangalore,Jaipur,1300,20,Volvo AC,17:00
+58,Bus,Jaipur,Bangalore,1250,20,Volvo AC,19:00
+59,Bus,Goa,Bangalore,700,10,Volvo AC,08:00
+60,Bus,Mumbai,Kerala,1000,18,Volvo AC,20:00
+61,Bus,Kerala,Mumbai,950,18,Volvo AC,22:00
+62,Bus,Delhi,Kerala,1500,32,Volvo AC,18:00
+63,Bus,Jaipur,Delhi,250,5,Volvo AC,10:00
+64,Bus,Goa,Mumbai,400,8,Volvo AC,07:00
+65,Bus,Goa,Mumbai,350,8,Regular,09:00
+66,Bus,Udaipur,Jaipur,400,4,Volvo AC,11:00
+67,Bus,Udaipur,Delhi,750,10,Volvo AC,15:00
+68,Train,Udaipur,Jaipur,300,3,Udaipur Express,13:00
+69,Train,Udaipur,Delhi,550,10,Udaipur Express,16:00
+70,Flight,Goa,Delhi,5200,2.5,Air India,11:00
+71,Flight,Goa,Delhi,4900,2.5,IndiGo,15:30
+72,Flight,Jaipur,Delhi,3300,1,SpiceJet,20:00
+73,Flight,Udaipur,Delhi,4100,1.5,Vistara,10:00
+74,Flight,Udaipur,Mumbai,4600,1.5,IndiGo,13:00
+75,Bus,Kerala,Delhi,1450,32,Volvo AC,19:00
+

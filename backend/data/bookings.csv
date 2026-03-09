@@ -1,0 +1,15 @@
+id,user_id,booking_type,item_id,item_name,from_city,to_city,check_in,check_out,guests,total_price,status,payment_status,payment_method,payment_details,created_at
+1,1,flight,1,Flight - Air India,Delhi,Mumbai,,,1,4500.0,confirmed,paid,,,2025-11-21T23:24:45.296554
+2,1,flight,2,Flight - IndiGo,Delhi,Mumbai,,,1,3800.0,confirmed,paid,,,2025-11-21T23:28:40.228361
+3,1,flight,1,Flight - Air India,Delhi,Mumbai,,,1,4500.0,confirmed,pending,,,2025-11-23T11:44:13.795526
+4,1,flight,1,Flight - Air India,Delhi,Mumbai,,,1,4500.0,confirmed,pending,,,2025-11-23T15:35:42.977539
+5,1,flight,1,Flight - Air India,Delhi,Mumbai,,,1,4500.0,confirmed,pending,,,2025-11-23T19:33:20.728298
+6,1,hotel,1,Grand Hotel,,Delhi,2025-11-24,2025-11-26,4,20000.0,confirmed,pending,,,2025-11-23T19:34:41.107412
+7,1,flight,2,Flight - IndiGo,Delhi,Mumbai,,,1,3800.0,confirmed,pending,,,2025-11-24T07:52:12.262959
+8,1,flight,1,Flight - Air India,Delhi,Mumbai,,,1,4500.0,confirmed,pending,,,2025-11-24T07:58:32.586253
+9,1,flight,1,Flight - Air India,Delhi,Mumbai,,,1,4500.0,confirmed,pending,,,2025-11-24T08:11:13.376628
+10,1,flight,1,Flight - Air India,Delhi,Mumbai,,,1,4500.0,confirmed,pending,,,2025-11-24T13:41:05.625750
+11,1,flight,1,Flight - Air India,Delhi,Mumbai,,,1,4500.0,confirmed,pending,,,2025-11-24T13:41:22.581523
+12,3,flight,1,Flight - Air India,Delhi,Mumbai,,,1,4500.0,confirmed,pending,,,2025-11-28T21:45:42.309305
+13,3,hotel,4,Seaside Hotel,,Mumbai,2025-11-29,2025-11-30,1,3000.0,confirmed,pending,,,2025-11-28T21:47:07.340378
+14,1,flight,1,Flight - Air India,Delhi,Mumbai,,,1,4500.0,confirmed,pending,,,2025-12-02T12:32:29.408805

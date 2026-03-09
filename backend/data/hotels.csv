@@ -1,0 +1,17 @@
+id,name,city,price_per_night,rating,amenities,address,description,best_time_to_visit,contact,check_in_time,check_out_time
+1,Grand Hotel,Delhi,2500,4.5,"WiFi,Pool,Gym,Spa",Connaught Place,"Luxurious hotel in heart of Delhi with modern amenities and excellent service","October to March","+91-11-23456789","14:00","12:00"
+2,Budget Inn,Delhi,800,3.2,"WiFi,AC",Paharganj,"Affordable accommodation near New Delhi Railway Station, perfect for backpackers","October to March","+91-11-23456790","12:00","11:00"
+3,Luxury Resort,Delhi,5000,4.8,"WiFi,Pool,Gym,Spa,Restaurant",Aerocity,"5-star luxury resort near airport with world-class facilities and fine dining","Year-round","+91-11-23456791","15:00","12:00"
+4,Seaside Hotel,Mumbai,3000,4.3,"WiFi,Pool,Beach Access",Juhu Beach,"Beachfront hotel with stunning Arabian Sea views and direct beach access","November to February","+91-22-23456789","14:00","12:00"
+5,City Center Hotel,Mumbai,2000,4.0,"WiFi,Gym,Restaurant",Andheri,"Modern hotel in commercial district with good connectivity and business facilities","Year-round","+91-22-23456790","14:00","12:00"
+6,Heritage Inn,Mumbai,1500,3.7,"WiFi,AC,Restaurant",Colaba,"Charming heritage property in historic Colaba area, close to Gateway of India","November to February","+91-22-23456791","13:00","11:00"
+7,Garden View Hotel,Bangalore,2200,4.2,"WiFi,Pool,Garden",Indiranagar,"Serene hotel with beautiful gardens, perfect for relaxation in tech city","October to March","+91-80-23456789","14:00","12:00"
+8,Modern Stay,Bangalore,1200,3.5,"WiFi,AC,Gym",Koramangala,"Budget-friendly hotel in trendy Koramangala with modern amenities","Year-round","+91-80-23456790","14:00","12:00"
+9,Palace Hotel,Jaipur,3500,4.6,"WiFi,Pool,Spa,Heritage",Old City,"Royal heritage hotel near City Palace with traditional Rajasthani architecture","October to March","+91-141-23456789","15:00","12:00"
+10,Desert Oasis,Jaipur,1800,3.9,"WiFi,AC,Restaurant",Bani Park,"Comfortable hotel with desert-themed decor and authentic Rajasthani cuisine","October to March","+91-141-23456790","14:00","12:00"
+11,Beach Resort,Goa,4000,4.7,"WiFi,Pool,Beach Access,Spa",Calangute,"Premium beachfront resort with water sports, spa, and multiple dining options","November to February","+91-832-23456789","15:00","12:00"
+12,Backpacker Hostel,Goa,600,3.0,"WiFi,AC",Anjuna,"Budget-friendly hostel popular with backpackers, close to Anjuna flea market","November to February","+91-832-23456790","12:00","11:00"
+13,Mountain View,Kerala,2800,4.4,"WiFi,Pool,Nature View",Munnar,"Scenic hill station hotel with breathtaking views of tea plantations and mountains","September to May","+91-486-23456789","14:00","12:00"
+14,Backwaters Inn,Kerala,2000,4.1,"WiFi,AC,Boating",Alleppey,"Riverside hotel offering houseboat packages and backwater cruise experiences","August to March","+91-477-23456789","14:00","12:00"
+15,Heritage Palace,Udaipur,4500,4.9,"WiFi,Pool,Spa,Lake View",City Palace Road,"Luxury palace hotel with stunning Lake Pichola views and royal treatment","September to March","+91-294-23456789","15:00","12:00"
+
